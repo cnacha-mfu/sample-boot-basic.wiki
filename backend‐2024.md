@@ -9,3 +9,5 @@
 | 30 Jul | Reflection and Practical Test                                       | 13:00-16:00              |                                                                                                               |                                             |
 | 31 Jul | Microservices Architecture, Feige proxy, Load balancer              | 9:00-12:00,13:00-16:00   | [08 Microservice Architecture.pptx](https://docs.google.com/presentation/d/1bhqIeurzc85Xt0ybcWyrWYACfeEveuXf/edit?usp=drive_link&ouid=105244663748674020842&rtpof=true&sd=true) | [Lab](#) |
 | 1 Aug  | Pub/Sub                                                             | 9:00-12:00,13:00-16:00   | [09 Event-driven architecture.pptx](https://docs.google.com/presentation/d/1AfkN6s7Rx7Hi1vU6-447XTH8cckPE2u8/edit?usp=drive_link&ouid=105244663748674020842&rtpof=true&sd=true)
+
+[Assignment](https://docs.google.com/presentation/d/11-YpOs48U9Qm34ue6plEDMZvx11WRNOF/edit?usp=sharing&ouid=105244663748674020842&rtpof=true&sd=true) Submission [here](https://classroom.github.com/a/zFFBZElb)
